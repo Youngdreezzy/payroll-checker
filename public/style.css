@@ -68,9 +68,3 @@ footer a{color:var(--accent);font-weight:600}
   .ticker span+span{display:none}
 }
 
-footer a:hover,
-footer a:focus-visible {
-  background: var(--accent);
-  color: #fff;
-  transform: translateY(-1px);
-}
